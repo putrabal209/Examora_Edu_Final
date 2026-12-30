@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Examora_Edu Final",
+  "description": "Platform pembuatan soal cerdas berbasis AI untuk guru dan institusi pendidikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "y7": [],
+  "Yp": []
+}
